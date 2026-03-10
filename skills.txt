@@ -1,0 +1,16 @@
+python
+machine learning
+deep learning
+sql
+html
+css
+javascript
+react
+nodejs
+flask
+django
+data analysis
+pandas
+numpy
+tensorflow
+pytorch
